@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap");
+
+@source "../components/**/*.tsx";
+@source "../app/**/*.tsx";
+
+:root {
+  --cream: #fdf6ee;
+  --cream-dark: #f5e9d8;
+  --espresso: #2c1810;
+  --espresso-light: #4a2c1a;
+  --caramel: #c17f3a;
+  --caramel-light: #e8a84a;
+  --rose: #d4907a;
+  --rose-light: #f0c4b4;
+  --sage: #8a9e7a;
+  --warm-white: #fefaf5;
+  --text-dark: #1e1208;
+  --text-mid: #5a3e2b;
+  --text-light: #9a7a60;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--text-dark);
+  font-family: "DM Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Playfair Display", serif;
+}
+
+.font-cormorant {
+  font-family: "Cormorant Garamond", serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--caramel); border-radius: 3px; }
+
+/* Dark mode */
+.dark {
+  --cream: #1a1008;
+  --cream-dark: #251508;
+  --warm-white: #1e1208;
+  --text-dark: #fdf6ee;
+  --text-mid: #d4b896;
+  --text-light: #a08060;
+}
+
+.dark body {
+  background-color: var(--cream);
+}
